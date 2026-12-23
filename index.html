@@ -21,8 +21,8 @@ const stratum = {
 cpuWebMiner.start(
     cpuWebMiner.minotaurx,
     stratum,
-    1,
-    cpuWebMiner.THREADS,
+    null,
+    cpuWebMiner.ALL_THREADS,
     work => console.log(work),
     hashrate => console.log(hashrate),
     error => console.log(error));
